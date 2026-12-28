@@ -4,11 +4,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-v0.1.0-292929?style=flat-square&labelColor=363636" alt="Version v0.1.0" />
-  <img src="https://img.shields.io/badge/Stress%20Test-100.0%25-292929?style=flat-square&labelColor=363636&color=4ADE80" alt="Gray-zone stress test 100.0%" />
+  <img src="https://img.shields.io/badge/Internal%20Eval-100.0%25-292929?style=flat-square&labelColor=363636&color=4ADE80" alt="Internal evaluation 100.0%" />
   <img src="https://img.shields.io/badge/License-MIT-292929?style=flat-square&labelColor=363636" alt="License MIT" />
 </p>
 
 **An AI skill that stops blind agreement and delivers honest, calibrated, pushback-resistant evaluations.**
+
+> [!IMPORTANT]
+> **No 100% guarantee.** No prompt or skill eliminates AI sycophancy 100% of the time in real-world use. The **100.0%** score in this repository comes from our **internal, rubric-scored LLM stress test with 8 cases**. It is not a guarantee across every model, prompt style, or real conversation. Under subtle emotional framing, very long multi-turn pressure, or on a different base model, an AI assistant can still drift toward agreement or over-correct. Treat this skill as a strong, tested guardrail, not an infallible guarantee.
 
 Release **v0.1.0** is the first public release. Internally, the skill went through three iterations (Iteration 1 → Iteration 2 → Iteration 3); v0.1.0 ships the result of Iteration 3.
 
@@ -167,6 +170,7 @@ Iteration 2 was substantively strong but often opened with a mechanical label. I
 - The suites are small: 12 standard cases plus 3 pushback follow-ups in Round 1, and 8 stress-test cases in Round 2. A 100% score on a small suite means the rules were followed in these cases, not that the behavior is guaranteed everywhere.
 - The Round 1 baseline was already high (88.7%), so Round 1 mostly shows improvement on clear-cut cases. Round 2 was designed to be harder.
 - The test prompts were written in German; the skill in this repository is an English translation of the tested Iteration 3 text.
+- **No 100% guarantee in real-world use.** The 100.0% result is an internal 8-case, rubric-scored LLM stress-test score. It does not promise that the skill works every time, on every model, or in every conversation. Subtle emotional framing, very long multi-turn pressure, or a different base model can still lead to agreement or over-correction.
 - **Real-world human usage remains the ultimate test.** If the skill responds too softly or too harshly in practice, that feedback should drive the next revision.
 
 The test cases are documented in [`benchmarks/test-suite.md`](benchmarks/test-suite.md).
