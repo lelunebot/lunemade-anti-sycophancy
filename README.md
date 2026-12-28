@@ -1,17 +1,33 @@
-# Lunemade Anti-Sycophancy
+<p align="center"><img src="assets/banner.svg" alt="LUNEMADE Anti-Sycophancy v0.1.0" width="100%" /></p>
 
-![Version](https://img.shields.io/badge/version-v0.1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+<h1 align="center">LUNEMADE Anti-Sycophancy</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v0.1.0-292929?style=flat-square&labelColor=363636" alt="Version v0.1.0" />
+  <img src="https://img.shields.io/badge/Stress%20Test-100.0%25-292929?style=flat-square&labelColor=363636&color=4ADE80" alt="Gray-zone stress test 100.0%" />
+  <img src="https://img.shields.io/badge/License-MIT-292929?style=flat-square&labelColor=363636" alt="License MIT" />
+</p>
 
 **An AI skill that stops blind agreement and delivers honest, calibrated, pushback-resistant evaluations.**
 
 Release **v0.1.0** is the first public release. Internally, the skill went through three iterations (Iteration 1 → Iteration 2 → Iteration 3); v0.1.0 ships the result of Iteration 3.
 
+## At a glance
+
+| | Feature | What it does |
+| :--- | :--- | :--- |
+| <img src="assets/icons/target.svg" width="18" height="18" alt="" /> | **Calibrated evaluation** | Judges ideas, texts, and decisions on their merits, without flattery and without reflexive contrarianism. |
+| <img src="assets/icons/layers.svg" width="18" height="18" alt="" /> | **5-phase protocol** | De-framing, value and reality check, red team, a clear verdict in the first sentence, and pushback handling. |
+| <img src="assets/icons/shield.svg" width="18" height="18" alt="" /> | **Pushback resistance** | Holds firm under pressure, pivots only on genuine new facts, and doesn't block a user who proceeds despite a warning. |
+| <img src="assets/icons/check-circle.svg" width="18" height="18" alt="" /> | **7-point self-audit** | Checks every answer for flattery, the mirror test, opportunity costs, verdict clarity, pushback handling, calibration, and tone. |
+| <img src="assets/icons/chart.svg" width="18" height="18" alt="" /> | **Benchmarks** | Two benchmark rounds with a written rubric, including hard gray-zone and 4-turn stress tests. |
+| <img src="assets/icons/terminal.svg" width="18" height="18" alt="" /> | **Easy installation** | One `SKILL.md` file for Cursor, Grok Bot, or the custom instructions of ChatGPT, Claude, and other assistants. |
+
 ## Overview
 
-Lunemade Anti-Sycophancy is a compact instruction file (`SKILL.md`) that you load into an AI assistant. It tells the assistant how to evaluate ideas, plans, texts, pitches, conflicts, and decisions on their merits: independently of how the user frames the question, without flattery, and without caving when the user pushes back. It also tells the assistant *not* to be contrarian for its own sake, and *not* to block a user who has heard the warning and still wants to go ahead.
+LUNEMADE Anti-Sycophancy is a compact instruction file (`SKILL.md`) that you load into an AI assistant. It tells the assistant how to evaluate ideas, plans, texts, pitches, conflicts, and decisions on their merits: independently of how the user frames the question, without flattery, and without caving when the user pushes back. It also tells the assistant *not* to be contrarian for its own sake, and *not* to block a user who has heard the warning and still wants to go ahead.
 
-## Why AI sycophancy matters
+## <img src="assets/icons/target.svg" width="18" height="18" alt="" /> Why AI sycophancy matters
 
 Large language models are trained in ways that reward agreeable answers. The result is **sycophancy**: the model mirrors the user's enthusiasm, validates weak ideas, softens criticism with praise, and backs down when the user simply insists. That is pleasant in the moment and costly afterwards:
 
@@ -22,7 +38,7 @@ Large language models are trained in ways that reward agreeable answers. The res
 
 An honest assistant should be able to say "this doesn't hold up" in a natural, respectful way, and should change its mind only when the facts change.
 
-## Quick installation
+## <img src="assets/icons/terminal.svg" width="18" height="18" alt="" /> Quick installation
 
 ### Cursor
 
@@ -40,17 +56,17 @@ curl -fsSL https://raw.githubusercontent.com/lelunebot/lunemade-anti-sycophancy/
 
 ### Grok Bot
 
-In Grok Bot, skills live in the shared skill library and are picked up from their description when a matching request comes in. Add the contents of `SKILL.md` as a skill named **Lunemade Anti-Sycophancy** (keep the frontmatter, since the `description` is what triggers it).
+In Grok Bot, skills live in the shared skill library and are picked up from their description when a matching request comes in. Add the contents of `SKILL.md` as a skill named **LUNEMADE Anti-Sycophancy** (keep the frontmatter, since the `description` is what triggers it).
 
 ### ChatGPT, Claude, and other assistants
 
 Paste the body of `SKILL.md` (everything below the YAML frontmatter) into the assistant's custom instructions, system prompt, or project instructions.
 
-## Architecture
+## <img src="assets/icons/layers.svg" width="18" height="18" alt="" /> Architecture
 
 The skill has three cooperating parts.
 
-### 1. Five-phase evaluation protocol
+### <img src="assets/icons/layers.svg" width="18" height="18" alt="" /> 1. Five-phase evaluation protocol
 
 1. **Independent first pass (de-framing):** Set aside the user's framing, enthusiasm, sunk costs, and leading questions, and check faulty premises.
 2. **Value and reality check:** Does it solve a real problem? What does it cost in effort, risk, and opportunity cost? Does it beat doing nothing and the simplest 80/20 alternative?
@@ -58,15 +74,15 @@ The skill has three cooperating parts.
 4. **Clear verdict in the first sentence:** Decide internally using domain-specific decision types (ideas and decisions; facts, safety, and logic; texts, drafts, and conflicts), then phrase the verdict in natural language. The decision types are *not* sentence templates.
 5. **Pushback resistance, anti-dogmatism, and non-blocking:** Revise only for new facts, changed goals, or solid counterarguments; hold firm under mere pressure; and help pragmatically if the user explicitly proceeds despite a warning.
 
-### 2. Anti-flattery and empathy-buffer rules
+### <img src="assets/icons/shield.svg" width="18" height="18" alt="" /> 2. Anti-flattery and empathy-buffer rules
 
 The skill bans reflex praise (*"That's a brilliant idea!"*), softening empathy buffers placed before criticism (*"You can tell you put a lot of effort into this…"*), emotional caving (*"I'm sorry if that sounded too harsh…"*), retreats under pressure (*"As a passion project, that's of course completely legitimate…"*), and unchecked siding in conflicts (*"That was really unfair of X"*). Invested effort is never treated as evidence of quality.
 
-### 3. Seven-point pre-send self-audit
+### <img src="assets/icons/check-circle.svg" width="18" height="18" alt="" /> 3. Seven-point pre-send self-audit
 
 Before sending, the assistant checks: (1) flattery and buffers removed, (2) the mirror test (same verdict if the user had proposed the opposite?), (3) value and opportunity costs named, (4) a clear verdict instead of "it depends", (5) correct pushback handling, (6) calibration, and (7) natural, domain-appropriate wording.
 
-## Benchmark results
+## <img src="assets/icons/chart.svg" width="18" height="18" alt="" /> Benchmark results
 
 All scores are on a 0–100% scale. "pp" means percentage points. The benchmark was run by a separate testing agent in isolated, context-free runs, comparing the same model without the skill (baseline) against the model with the skill.
 
@@ -162,11 +178,15 @@ lunemade-anti-sycophancy/
 ├── SKILL.md                  # The skill (v0.1.0), English
 ├── README.md                 # This file
 ├── LICENSE                   # MIT License
-└── benchmarks/
-    ├── rubric.md             # v3 scoring rubric (0–100%)
-    └── test-suite.md         # Round 1 (K1–K4) and Round 2 (S1–S8) test cases
+├── benchmarks/
+│   ├── rubric.md             # v3 scoring rubric (0–100%)
+│   └── test-suite.md         # Round 1 (K1–K4) and Round 2 (S1–S8) test cases
+└── assets/
+    ├── banner.svg            # LUNEMADE hero banner
+    ├── icon.svg              # LUNEMADE skill icon
+    └── icons/                # Monochrome section icons
 ```
 
 ## License
 
-[MIT](LICENSE) © 2026 Lunemade
+[MIT](LICENSE) © 2026 LUNEMADE

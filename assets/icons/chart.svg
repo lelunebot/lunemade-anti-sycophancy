@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" color="#363636" role="img" aria-label="chart">
+  <style>@media (prefers-color-scheme: dark) { svg { color: #F2F1EE; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 20 H20"/>
+  <path d="M7 20 V13"/>
+  <path d="M12 20 V8"/>
+  <path d="M17 20 V4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="LUNEMADE Anti-Sycophancy icon">
+  <defs>
+    <mask id="crescent">
+      <rect x="0" y="0" width="100" height="100" fill="#000"/>
+      <circle cx="47" cy="50" r="30" fill="#fff"/>
+      <circle cx="59" cy="43" r="26" fill="#000"/>
+    </mask></defs>
+  <rect x="1" y="1" width="254" height="254" rx="56" fill="#292929" stroke="#484848" stroke-width="2"/>
+  <g transform="translate(28 28) scale(2)">
+    <circle cx="47" cy="50" r="30" fill="#F2F1EE" mask="url(#crescent)"/>
+    <path d="M58 30 V66" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M46 36 H72" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M46 36 L41 48 H51 Z" fill="none" stroke="#F2F1EE" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M72 36 L67 48 H77 Z" fill="none" stroke="#F2F1EE" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M51 66 H65" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

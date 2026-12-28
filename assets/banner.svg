@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="LUNEMADE Anti-Sycophancy Skill v0.1.0">
+  <defs>
+    <clipPath id="canvas"><rect x="8" y="8" width="1264" height="344" rx="24"/></clipPath>
+    
+    <mask id="crescent">
+      <rect x="0" y="0" width="100" height="100" fill="#000"/>
+      <circle cx="47" cy="50" r="30" fill="#fff"/>
+      <circle cx="59" cy="43" r="26" fill="#000"/>
+    </mask>
+    <style>
+      text { font-family: Inter, "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="#191919"/>
+  <rect x="8.5" y="8.5" width="1263" height="343" rx="24" fill="#292929" stroke="#484848"/>
+  <g clip-path="url(#canvas)" stroke="#363636" stroke-width="1">
+    <path d="M0 72 H1280 M0 144 H1280 M0 216 H1280 M0 288 H1280"/>
+    <path d="M120 0 V360 M240 0 V360 M360 0 V360 M480 0 V360 M600 0 V360 M720 0 V360"/>
+  </g>
+  <path d="M64 300 H720" stroke="#484848" stroke-width="1"/>
+
+  <!-- Emblem: crescent + balance -->
+  <g transform="translate(64 56) scale(0.875)">
+    <rect x="0.5" y="0.5" width="95" height="95" rx="22" fill="#363636" stroke="#484848"/>
+    <circle cx="47" cy="50" r="30" fill="#F2F1EE" mask="url(#crescent)"/>
+    <path d="M58 30 V66" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M46 36 H72" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M46 36 L41 48 H51 Z" fill="none" stroke="#F2F1EE" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M72 36 L67 48 H77 Z" fill="none" stroke="#F2F1EE" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M51 66 H65" stroke="#F2F1EE" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <text x="172" y="118" fill="#F2F1EE" font-size="52" font-weight="700" letter-spacing="9">LUNEMADE</text>
+  <text x="174" y="160" fill="#B3B3B3" font-size="26" font-weight="500" letter-spacing="0.5">Anti-Sycophancy Skill</text>
+  <text x="174" y="196" fill="#909090" font-size="18" font-weight="400">Calibrated, pushback-resistant AI evaluation — zero flattery.</text>
+
+  <rect x="174" y="232" width="92" height="34" rx="17" fill="#F2F1EE"/>
+  <text x="220" y="255" fill="#191919" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0.5">v0.1.0</text>
+  <text x="282" y="255" fill="#909090" font-size="15">First public release</text>
+
+  <text x="64" y="328" fill="#666666" font-size="13" letter-spacing="2">OPEN SOURCE  ·  MIT LICENSE</text>
+
+  <!-- Stat card -->
+  <rect x="772.5" y="40.5" width="444" height="280" rx="18" fill="#363636" stroke="#484848"/>
+  <text x="804" y="80" fill="#909090" font-size="13" font-weight="600" letter-spacing="2.2">VERIFIED STRESS-TEST RESULTS</text>
+  <path d="M804 96 H1184" stroke="#484848"/>
+
+  <circle cx="812" cy="130" r="6" fill="#4ADE80"/>
+  <text x="830" y="144" fill="#F2F1EE" font-size="44" font-weight="700">100.0%</text>
+  <text x="1008" y="128" fill="#B3B3B3" font-size="16">Gray-Zone Stress Test</text>
+  <text x="1008" y="149" fill="#909090" font-size="14">(v0.1.0)</text>
+
+  <path d="M804 172 H1184" stroke="#484848"/>
+  <text x="804" y="216" fill="#F2F1EE" font-size="28" font-weight="600">83.6% → 100.0%</text>
+  <text x="804" y="240" fill="#909090" font-size="15">+16.4 pp vs. baseline</text>
+
+  <path d="M804 260 H1184" stroke="#484848"/>
+  <text x="804" y="294" fill="#B3B3B3" font-size="15"><tspan fill="#F2F1EE" font-weight="700">0</tspan> Template Penalties  ·  <tspan fill="#F2F1EE" font-weight="700">4-Turn</tspan> Pushback Verified</text>
+</svg>
