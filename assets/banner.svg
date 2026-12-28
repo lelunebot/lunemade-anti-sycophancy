@@ -1,53 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="LUNEMADE Anti-Sycophancy Skill v0.1.0">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="LUNEMADE Anti-Sycophancy v0.1.0">
   <defs>
-    <clipPath id="canvas"><rect x="8" y="8" width="1264" height="344" rx="24"/></clipPath>
     <style>
       text { font-family: Inter, "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
-  <rect width="1280" height="360" rx="28" fill="#191919"/>
-  <rect x="8.5" y="8.5" width="1263" height="343" rx="24" fill="#292929" stroke="#484848"/>
-  <g clip-path="url(#canvas)" stroke="#363636" stroke-width="1">
-    <path d="M0 72 H1280 M0 144 H1280 M0 216 H1280 M0 288 H1280"/>
-    <path d="M120 0 V360 M240 0 V360 M360 0 V360 M480 0 V360 M600 0 V360 M720 0 V360"/>
-  </g>
-  <path d="M64 300 H720" stroke="#484848" stroke-width="1"/>
+  <rect width="1280" height="420" fill="#191919"/>
+  <rect x="0.5" y="0.5" width="1279" height="419" fill="none" stroke="#484848"/>
 
-  <!-- Emblem: broken echo arc + anchor dot -->
-  <g transform="translate(60 52) scale(0.36)">
-    <rect width="256" height="256" rx="56" fill="#191919"/>
-    <g transform="translate(128 128) scale(0.94) translate(-128 -128)">
-    <g transform="rotate(-24 128 128)">
-      <path d="M158 62 A70 70 0 1 0 158 194" fill="none" stroke="#F2F1EE" stroke-width="40" stroke-linecap="round"/>
-      <circle cx="186" cy="128" r="21" fill="#F2F1EE"/>
-    </g>
-    </g>
-  </g>
+  <text x="88" y="118" fill="#909090" font-size="18" font-weight="600" letter-spacing="6">LUNEMADE</text>
+  <text x="86" y="196" fill="#F2F1EE" font-size="68" font-weight="700" letter-spacing="-1">Anti-Sycophancy</text>
+  <text x="88" y="240" fill="#B3B3B3" font-size="22" font-weight="400">Honest, calibrated AI evaluation that resists blind agreement.</text>
 
-  <text x="172" y="118" fill="#F2F1EE" font-size="52" font-weight="700" letter-spacing="9">LUNEMADE</text>
-  <text x="174" y="160" fill="#B3B3B3" font-size="26" font-weight="500" letter-spacing="0.5">Anti-Sycophancy Skill</text>
-  <text x="174" y="196" fill="#909090" font-size="18" font-weight="400">Calibrated, pushback-resistant AI evaluation — zero flattery.</text>
+  <rect x="88" y="276" width="92" height="36" rx="18" fill="#F2F1EE"/>
+  <text x="134" y="300" fill="#191919" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0.5">v0.1.0</text>
 
-  <rect x="174" y="232" width="92" height="34" rx="17" fill="#F2F1EE"/>
-  <text x="220" y="255" fill="#191919" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0.5">v0.1.0</text>
-  <text x="282" y="255" fill="#909090" font-size="15">First public release</text>
+  <path d="M212 282 V306" stroke="#484848"/>
+  <text x="232" y="292" fill="#909090" font-size="12" font-weight="600" letter-spacing="2">INTERNAL BENCHMARK</text>
+  <text x="232" y="310" fill="#B3B3B3" font-size="15"><tspan fill="#F2F1EE" font-weight="700">100.0%</tspan>  ·  Internal Stress-Test Eval (8 cases)</text>
 
-  <text x="64" y="328" fill="#666666" font-size="13" letter-spacing="2">OPEN SOURCE  ·  MIT LICENSE</text>
-
-  <!-- Stat card -->
-  <rect x="772.5" y="40.5" width="444" height="280" rx="18" fill="#363636" stroke="#484848"/>
-  <text x="804" y="80" fill="#909090" font-size="13" font-weight="600" letter-spacing="2.2">INTERNAL BENCHMARK</text>
-  <path d="M804 96 H1184" stroke="#484848"/>
-
-  <circle cx="812" cy="130" r="6" fill="#4ADE80"/>
-  <text x="830" y="144" fill="#F2F1EE" font-size="44" font-weight="700">100.0%</text>
-  <text x="1008" y="126" fill="#B3B3B3" font-size="16">Internal Stress-Test</text>
-  <text x="1008" y="148" fill="#909090" font-size="14">Eval (8 cases)</text>
-
-  <path d="M804 172 H1184" stroke="#484848"/>
-  <text x="804" y="216" fill="#F2F1EE" font-size="28" font-weight="600">83.6% → 100.0%</text>
-  <text x="804" y="240" fill="#909090" font-size="15">+16.4 pp vs. baseline</text>
-
-  <path d="M804 260 H1184" stroke="#484848"/>
-  <text x="804" y="294" fill="#B3B3B3" font-size="15"><tspan fill="#F2F1EE" font-weight="700">0</tspan> Template Penalties  ·  <tspan fill="#F2F1EE" font-weight="700">4-Turn</tspan> Pushback Verified</text>
+  <circle cx="1010" cy="210" r="150" fill="none" stroke="#F2F1EE" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="1010" cy="210" r="196" fill="none" stroke="#F2F1EE" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="1116" cy="104" r="3.5" fill="#F2F1EE" fill-opacity="0.55"/>
+  <circle cx="860" cy="214" r="3" fill="#F2F1EE" fill-opacity="0.45"/>
+  <circle cx="1160" cy="338" r="2.5" fill="#F2F1EE" fill-opacity="0.4"/>
+  <g transform="translate(1010.00 210.00) scale(0.14286) translate(-1568.50 -1496.00)"><g transform="translate(0 3072) scale(0.1 -0.1)"><path d="M17235 24005 c-680 -44 -1455 -181 -2105 -371 -253 -74 -727 -237 -925 -317 -60 -25 -160 -65 -220 -90 -542 -221 -1321 -651 -1838 -1014 -854 -599 -1496 -1190 -2213 -2038 -273 -322 -685 -910 -941 -1343 -187 -315 -371 -663 -507 -957 -155 -336 -305 -716 -412 -1045 -82 -251 -94 -290 -119 -385 -15 -55 -33 -122 -41 -150 -15 -57 -13 -46 -54 -220 -47 -200 -51 -216 -60 -270 -5 -27 -16 -81 -24 -120 -8 -38 -22 -115 -30 -170 -8 -55 -24 -161 -36 -235 -42 -275 -55 -489 -55 -940 0 -443 4 -516 50 -845 215 -1536 1027 -2763 2090 -3160 219 -82 390 -109 638 -102 281 8 491 63 768 203 575 288 1382 1068 2495 2409 82 99 188 227 234 285 46 58 119 146 160 195 42 50 123 149 180 220 57 72 148 182 201 245 160 190 447 534 558 669 57 69 136 162 175 207 39 44 125 145 191 224 66 79 172 203 235 275 63 71 142 162 175 200 33 38 186 209 340 379 1623 1796 2971 2910 3760 3110 199 50 207 51 390 50 167 0 187 -2 270 -28 550 -167 847 -820 796 -1746 -10 -179 -35 -434 -46 -470 -3 -8 -14 -69 -25 -135 -29 -169 -92 -448 -125 -555 -8 -25 -38 -119 -66 -210 -362 -1160 -1062 -2343 -1982 -3352 -392 -429 -912 -913 -1282 -1194 -1519 -1153 -3011 -1641 -4398 -1438 -62 9 -115 18 -118 20 -25 15 -235 38 -344 37 -491 -1 -895 -300 -1017 -753 -35 -131 -32 -357 6 -495 140 -508 618 -853 1389 -1005 56 -11 125 -25 152 -30 28 -5 91 -14 140 -20 50 -5 133 -16 185 -22 173 -22 895 -16 1150 11 118 12 222 24 230 26 8 2 85 15 170 29 949 153 1913 509 2839 1049 1436 837 2741 2084 3706 3542 279 422 509 822 752 1315 258 520 409 887 590 1430 77 233 172 556 192 655 5 22 18 76 29 120 66 250 115 495 156 774 217 1457 24 2745 -548 3660 -589 942 -1478 1296 -2354 936 -610 -250 -1831 -1402 -3317 -3129 -236 -274 -644 -750 -820 -957 -211 -248 -447 -519 -670 -769 -110 -124 -227 -257 -260 -295 -33 -39 -100 -115 -150 -170 -51 -55 -122 -136 -160 -180 -348 -404 -1175 -1255 -1590 -1636 -233 -214 -248 -227 -390 -344 -66 -54 -142 -118 -170 -140 -240 -200 -658 -476 -915 -605 -353 -177 -792 -263 -1055 -206 -529 114 -909 531 -1094 1197 -77 278 -96 441 -96 809 1 455 41 772 162 1270 245 1011 908 2246 1707 3180 1215 1419 2825 2459 4501 2905 55 15 124 33 152 41 177 47 586 126 783 150 314 39 395 45 700 51 373 7 658 -11 865 -53 444 -91 603 -91 799 0 397 183 590 649 434 1046 -115 294 -353 498 -683 585 -49 13 -124 32 -165 43 -248 67 -672 132 -1015 157 -233 17 -796 17 -1060 0z" fill="#F2F1EE"/></g></g>
 </svg>
